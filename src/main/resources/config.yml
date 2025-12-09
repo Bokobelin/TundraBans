@@ -1,0 +1,2 @@
+ban-message: "§cYou are banned!\nReason: {reason}{until}"
+warn-message: "§eYou have {warns} warning(s): {reason}"

@@ -1,0 +1,49 @@
+name: TundraBans
+version: '1.0-SNAPSHOT'
+depend: [CommandAPI]
+main: org.eraz.tundraBans.TundraBans
+api-version: '1.21'
+prefix: TundraBans
+load: STARTUP
+authors: [ Bokobelin ]
+commands:
+    tundrabans:
+        description: Main command for TundraBans plugin
+        usage: /<command>
+        aliases: [tbans, tb]
+        permission: tundrabans.use
+        permission-message: You do not have permission to use TundraBans commands.
+    history:
+        description: View the ban history of a player
+        usage: /<command> <player>
+        aliases: [h, hist]
+        permission: tundrabans.history
+        permission-message: You do not have permission to view ban history.
+    ban:
+        description: Ban a player from the server
+        usage: /<command> <player> [reason]
+        aliases: []
+        permission: tundrabans.ban
+        permission-message: You do not have permission to ban players.
+    unban:
+        description: Unban a player from the server
+        usage: /<command> <player>
+        aliases: []
+        permission: tundrabans.unban
+        permission-message: You do not have permission to unban players.
+    tempban:
+        description: Temporarily ban a player from the server
+        usage: /<command> <player> <duration> [reason]
+        aliases: [tban]
+        permission: tundrabans.tempban
+        permission-message: You do not have permission to temporarily ban players.
+    warn:
+      description: Warn a player
+      usage: /<command> <player> [reason]
+      permission: tundrabans.warn
+      permission-message: You do not have permission to warn players.
+    unwarn:
+      description: Remove a warning from a player
+      usage: /<command> <player>
+      permission: tundrabans.unwarn
+      permission-message: You do not have permission to unwarn players.
